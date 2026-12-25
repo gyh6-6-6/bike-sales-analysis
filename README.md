@@ -27,7 +27,7 @@
 
 ![产品销售结构](docs/img/product_mix.png)
 
-完整产物见 `output
+完整产物见 output
 
 ## 目录结构
 
