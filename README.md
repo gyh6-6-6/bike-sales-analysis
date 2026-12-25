@@ -27,7 +27,7 @@
 
 ![产品销售结构](docs/img/product_mix.png)
 
-完整产物见 `output/`（3 张图 + `销售分析月报.xlsx`，Sheet 对应 Q1–Q5；重跑脚本后 Q6 季度达成会追加为独立 Sheet）。
+完整产物见 `output
 
 ## 目录结构
 
